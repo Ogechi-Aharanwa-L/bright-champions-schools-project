@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form & Input Elements</title>
+</head>
+<body>
+    <form>
+       <label for="">Full Name</label>
+       <input type="text" placeholder="First Last" id="Full Name">
+
+       <br><br>
+
+       <label for="Email">Email</label>
+       <input 
+       type="email" 
+       placeholder="john@example.com" id="email"
+       >
+       <br><br>
+
+       <label for="password">Password</label>
+       <input 
+       type="password" id="password" 
+       placeholder="At least 6 characters"
+       >
+       <br><br>
+       
+       <label for="Age">Age</label>
+       <input 
+       type="number" 
+       placeholder="Enter Your age" id="age"
+       >
+       <br><br>
+
+       <label for="Date of Birth">Date of Birth</label>
+       <input type="date" 
+       id="date-of-birth">
+       <br><br>
+
+       <label for="Datetime">Meeting Time</label>
+       <input type="datetime-local" 
+       id="datetime">
+       <br><br>
+    
+       <label for="Framework">Preferred Framework</label>
+       <select id="framework">
+        <option value="">Select an option</option>
+        <option value="react">React</option>
+        <option value="Vue">Vue</option>
+        <option value="angular">Angular</option>
+       </select>
+       <br><br>
+       <label for="gender">Gender</label> <br>
+       <input type="radio" name="gender" id="male">
+       <label for="male">Male</label>
+
+       <input type="radio" name="gender" id="female">
+       <label for="female">Female</label>
+
+       <!--An alternative approach-->
+    
+       <label>
+        <input type="radio" name="gender">
+        Other
+       </label>
+       <br><br>
+       
+        <label for="skills"> Technical Skills</label>
+        <br>
+        <input 
+        type="checkbox" 
+        name="skills" 
+        id="html"
+        >
+        <label for="html">HTML</label>
+
+        <input 
+        type="checkbox"
+         name="skills" 
+         id="css">
+        <label for="css">CSS</label>
+
+        <input 
+         type="checkbox"
+         name="skills"
+         id="javascript"
+         >
+         <label for="javascript">Javascript</label>
+
+         <input 
+         type="checkbox"
+         name="skills"
+         id="react"
+         >
+         <label for="react">React</label>
+
+         <br><br>
+         <label for="phone">Phone Number</label>
+         <input type="tel" id="phone" name="phone" placeholder="+234800000000">
+
+         <br><br>
+         <label for="url">GitHub Profile</label>
+         <input type="url" id="url" name="github" placeholder="https://github.com/username">
+
+
+         <br><br>
+         <label for="search">Search</label>
+         <input type="search" name="Users-search" id="search" placeholder="Search...">
+
+         <br><br>
+         <label for="color">Preferred Color</label>
+         <input type="color" name="Preferred-color" id="color">
+
+         <br><br>
+         <label for="rating">Rate your Technical Skills</label>
+         <input type="range" name="skill rating" id="rating" min="1" max="10">
+
+         <br><br>
+         <label for="cv">Upload CV</label>
+         <input type="file" name="cv" id="cv" accept=".pdf">
+
+
+
+    </form>
+
+        
+    
+</body>
+</html>

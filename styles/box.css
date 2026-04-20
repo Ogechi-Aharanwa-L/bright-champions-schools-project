@@ -1,0 +1,16 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.box {
+width:fit-content;
+border: 3px solid rgba(122, 54, 54, 0.321);
+margin: 16px 30px 50px 80px;
+padding: 16px 72px 90px 130px;
+height: 150px;
+
+}

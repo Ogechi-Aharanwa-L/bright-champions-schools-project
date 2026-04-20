@@ -1,0 +1,45 @@
+h1 {
+    color:green ;
+    text-decoration: underline;
+    font-size: 50px;
+    
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.intro p{
+    color: chocolate;
+    font-weight: 900;
+    font-size: 32px;
+}
+
+div p {color: blue;
+    font-size: 10px;
+
+}
+
+
+.action p,a,span {
+    color: cornflowerblue;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+#intro-text {
+    color: darkorchid;
+    font-weight: 900;
+
+}
+
+#intro
+
+
+
+.container > h2{
+    color: darkmagenta;
+    font-weight: 900;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+}

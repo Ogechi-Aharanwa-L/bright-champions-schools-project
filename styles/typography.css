@@ -1,0 +1,39 @@
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Playfair Display", serif;
+
+}
+
+h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 40px;
+    text-align:left;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    background-color: rgba(30, 156, 210, 0.547);
+}
+
+.text p {
+    font-size: 25px;
+    font-weight: 500;
+    text-align: justify;
+    line-height: 2;
+}
+
+.text a {
+text-decoration: underline;
+}
+
+.text h2 {
+    text-transform: capitalize;
+    letter-spacing: 2px;
+    color: blue;
+    background-color: aquamarine;
+    padding: 10px;
+
+}
